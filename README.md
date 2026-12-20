@@ -1,5 +1,15 @@
 # XdLauncher-Tauri — xd launcher на Rust + Tauri 2 + Vue 3
 
+🌐 **Сайт и загрузка:** [xdlaunch.fun](https://xdlaunch.fun)
+
+## Скриншоты
+
+| Главная | Каталог модов |
+|:---:|:---:|
+| ![Главная: продолжить играть и библиотека инстансов](docs/screenshots/home.png) | ![Каталог: Modrinth, Minecraft Inside, RuMinecraft, CurseForge](docs/screenshots/catalog.png) |
+| **Страница мода** | **Настройки и темы** |
+| ![Страница мода с описанием и установкой](docs/screenshots/mod-page.png) | ![Настройки: темы и палитра](docs/screenshots/settings.png) |
+
 Полный перенос WPF-лаунчера `XdLauncher` (C#) на **Rust / Tauri 2** с фронтендом на **Vue 3 + Vite**.
 
 ## Структура
