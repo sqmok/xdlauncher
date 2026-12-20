@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "xd-launcher",
+  "version": "5.1.0",
+  "identifier": "fun.xdlaunch.launcher",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' asset: http://asset.localhost data: blob: https:; font-src 'self' data: https:; connect-src 'self' ipc: http://ipc.localhost http://localhost:5173 ws://localhost:5173; media-src 'self' data: blob: https:; frame-src 'none'; child-src 'none'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "xdlauncher",
+    "homepage": "https://xdlaunch.fun",
+    "copyright": "© 2026 xdlauncher",
+    "category": "Game",
+    "shortDescription": "Minecraft-лаунчер с инстансами и модами Modrinth",
+    "longDescription": "xdlauncher x Modrinth: отдельные инстансы, моды, ресурспаки, шейдеры, миры, серверы, скины, плащи и полная кастомизация интерфейса.",
+    "icon": ["icons/icon.ico"],
+    "windows": {
+      "allowDowngrades": false,
+      "bundleVCRuntime": true,
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "headerImage": "installer/header.bmp",
+        "sidebarImage": "installer/sidebar.bmp",
+        "uninstallerHeaderImage": "installer/uninstaller-header.bmp",
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "installMode": "currentUser",
+        "languages": ["Russian", "English"],
+        "customLanguageFiles": {
+          "Russian": "installer/Russian.nsh"
+        },
+        "displayLanguageSelector": false,
+        "compression": "lzma"
+      }
+    }
+  }
+}

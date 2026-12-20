@@ -1,0 +1,24 @@
+# Зависимости и сборка фронтенда
+node_modules/
+dist/
+
+# Сборка Rust / Tauri
+src-tauri/target/
+src-tauri/target-*/
+src-tauri/gen/schemas/
+
+# Готовые бинарники
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# Локальные файлы
+.env
+.env.*
+*.log
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
