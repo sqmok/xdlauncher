@@ -2,6 +2,7 @@
   "name": "xd-launcher-ui",
   "private": true,
   "version": "5.1.0",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
